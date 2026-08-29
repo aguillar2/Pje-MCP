@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Perfil do Chrome usado no CDP (contém sessão autenticada — nunca commitar)
+perfil-pje/
+
+# Autos baixados (dados de processo)
+autos/
+*.pdf
+
+# Segredos
+.env
